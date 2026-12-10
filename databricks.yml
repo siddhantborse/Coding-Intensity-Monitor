@@ -1,0 +1,4 @@
+# Databricks Asset Bundle config.
+# Placeholder: jobs, pipelines and targets get defined here later.
+bundle:
+  name: coding-intensity-monitor
